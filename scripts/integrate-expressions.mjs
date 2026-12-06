@@ -1,0 +1,50 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {spawn} from 'node:child_process';
+import {randomUUID} from 'node:crypto';
+import {unpackProject,packProject} from '../public/project.mjs';
+import {currentExpressions,expressionModelStamp} from '../public/expression-authoring.mjs';
+import {registerSourceBlend} from '../public/source-blend.mjs';
+import {sourceForReview} from './source-blend.mjs';
+import {writeProject,digest} from './project-write.mjs';
+import {findBlender} from '../server-jobs.mjs';
+import {registerReviewVRM} from '../public/review-vrm.mjs';
+import {verifySavedSprings} from '../server-spring-verification.mjs';
+import {verifyVRMExpressions} from './verify-vrm-expressions.mjs';
+import {vrmExpressionMapping} from '../public/vrm-expression-map.mjs';
+const root=path.resolve(import.meta.dirname,'..');
+export async function integrateExpressions(projectFile,{expected,sourceBlend,output=projectFile,prepared}={}){
+ const original=await fs.readFile(projectFile);if(expected&&digest(original)!==expected)throw Error('プロジェクトが更新されています。保存して確認し直してください。');
+ const {project:p,files}=prepared||await unpackProject(original);const e=currentExpressions(p);
+ if(!e||e.integration||e.adoption)throw Error('現在のモデルに対応する仕上げた表情成果を確認してください。');
+ if(e.sourceSha256!==p.springSetup?.blendHash)throw Error('表情制作後に制作元が変わっています。現在のモデルへ差分を統合して再確認してください。');
+ if(sourceBlend)await registerSourceBlend(p,files,await fs.readFile(sourceBlend));
+ const folder=path.dirname(path.resolve(output));await fs.mkdir(folder,{recursive:true});
+ const source=await sourceForReview(p,files,folder),work=path.join(folder,'work','expr-run-'+randomUUID().replaceAll('-','').slice(0,16));await fs.mkdir(work,{recursive:true});
+ const authored=path.join(work,'authored.blend');await fs.writeFile(authored,files.get(e.blend),{flag:'wx'});
+ const config={source,authored,blend:path.join(work,'integrated.blend'),vrm:path.join(work,'review.vrm'),fbx:path.join(work,'integrated.fbx'),report:path.join(work,'preservation.json'),keys:e.keys,mapping:vrmExpressionMapping(e.keys)};
+ const configFile=path.join(work,'config.json');await fs.writeFile(configFile,JSON.stringify(config));
+ const executable=await findBlender();if(!executable)throw Error('表情の統合にはBlenderが必要です。');
+ await new Promise((resolve,reject)=>{const child=spawn(executable,['--background','--factory-startup','--disable-autoexec','--python-exit-code','1','--python',path.join(root,'scripts/integrate-expressions.py'),'--',configFile],{windowsHide:true,shell:false,stdio:['ignore','pipe','pipe']});let log='';for(const s of [child.stdout,child.stderr])s.on('data',d=>{log+=d;});const timer=setTimeout(()=>{child.kill();reject(Error('表情の統合処理が制限時間を超えました。'));},300000);child.on('error',error=>{clearTimeout(timer);reject(error);});child.on('close',async code=>{clearTimeout(timer);await fs.writeFile(path.join(work,'blender.log'),log);code===0?resolve():reject(Error(log.slice(-6000)));});});
+ const report=JSON.parse(await fs.readFile(config.report,'utf8'));
+ if(!report.preserved||report.sourceSha256!==p.springSetup.blendHash||report.authoredSha256!==digest(files.get(e.blend)))throw Error('表情の保持検査結果が一致しません。');
+ const blend=await fs.readFile(config.blend),fbx=await fs.readFile(config.fbx),vrm=await fs.readFile(config.vrm),assetPath='assets/'+randomUUID()+'/expression-integrated.fbx',priorSource=p.springSetup.blendHash;
+ p.assets.push({path:assetPath,role:'assembled',filename:'expression-integrated.fbx',sha256:digest(fbx),resources:[]});files.set(assetPath,fbx);p.updatedModel={path:assetPath,previous:p.updatedModel.path,at:new Date().toISOString()};
+ p.springSetup={version:1,blendHash:digest(blend),modelHash:digest(fbx)};await registerSourceBlend(p,files,blend);
+ const auditFolder=path.join(work,'audit');await fs.mkdir(path.join(auditFolder,'work'),{recursive:true});await fs.writeFile(path.join(auditFolder,'work/review.vrm'),vrm);
+ const verified=await verifySavedSprings(root,p,auditFolder,'review',{blend:config.blend});
+ const expressionRuntime=await verifyVRMExpressions(vrm,{expected:config.mapping.map(x=>x.name)});
+ const r=await registerReviewVRM(p,files,vrm);p.springVerification={version:1,blendHash:verified.blendHash,vrmHash:r.sha256,targets:verified.targets,runtime:verified.runtime};
+ const reportBytes=Buffer.from(JSON.stringify({preservation:report,mapping:config.mapping,verification:verified,expressionRuntime},null,2)),reportPath='documents/expression-integration/'+digest(reportBytes)+'.json';p.documents.push({path:reportPath,sha256:digest(reportBytes)});files.set(reportPath,reportBytes);
+ e.integration={version:1,sourceBlendHash:priorSource,authoredBlendHash:digest(files.get(e.blend)),resultBlendHash:p.sourceBlend.sha256,modelStamp:expressionModelStamp(p),vrmHash:r.sha256,report:reportPath};
+ delete p.expressionEditor;
+ if(digest(await fs.readFile(projectFile))!==digest(original))throw Error('統合検査中にプロジェクトが更新されました。結果を上書きせず停止しました。');
+ await sourceForReview(p,files,folder);
+ const packed=await packProject(p,files);await writeProject(output,new Uint8Array(await packed.blob.arrayBuffer()),{input:projectFile,expected:path.resolve(output)===path.resolve(projectFile)?digest(original):undefined});
+ return {project:output,work,sourceBlend:p.sourceBlend,expressions:config.mapping.map(x=>x.name),reviewVRM:r};
+}
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
+ const args=process.argv.slice(2),option=name=>{const i=args.indexOf(name);if(i<0)return;return args[i+1];};
+ console.log(JSON.stringify(await integrateExpressions(args[0],{sourceBlend:option('--source-blend'),output:option('--output')||args[0]}),null,2));
+}

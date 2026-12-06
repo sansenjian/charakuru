@@ -1,0 +1,1190 @@
+{
+  "product": "Charakuru",
+  "version": "1.1.1",
+  "files": [
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "fab0031b1a715dfa4975c97363cab3c32588e3cfc71edc809289dc3aa137de0d"
+    },
+    {
+      "path": "docs/images/zh-CN/01-start.png",
+      "sha256": "ee9f8a30845f62c989e72865f1fc9743f0d1928434baa721be81b84d583df7f7"
+    },
+    {
+      "path": "docs/images/zh-CN/20-settings.png",
+      "sha256": "49268efb8091319e034efd71af1d921b4101a19e1e2ad1e4f4d5dbe7fe4d60a5"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "55b81e20e3f8c848c55b0d6bc4735314716dc804f946e6de4fdf0b5098838d6c"
+    },
+    {
+      "path": "docs/tutorial.zh-CN.md",
+      "sha256": "3f68f15a88e273796a26f10e415eaaebf994827e4ecd13ff7e255c6a0e32b1a1"
+    },
+    {
+      "path": "docs/browser-use.zh-CN.md",
+      "sha256": "667a56e333529c62b8f9f297b5844c637b177a053f43bf654b4dffdc8f1e4b39"
+    },
+    {
+      "path": "docs/preview-user.zh-CN.md",
+      "sha256": "27f61e94b6fc7f5a83bf16c5be33dc4c40ad68982a735bb3576658decf18a11e"
+    },
+    {
+      "path": "docs/license.zh-CN.md",
+      "sha256": "ab4cbdf27b9cc4f3cac9e2ae006ed35a25b6631ad9af085c0bcca27a5a77218a"
+    },
+    {
+      "path": "docs/getting-started.zh-CN.md",
+      "sha256": "ea4fa801c7932003a4ee126ed753c1f02934df612d37d3f09253ebfbac08bf68"
+    },
+    {
+      "path": "public/translations-zh.mjs",
+      "sha256": "3fed1a6c6a676e9c65a4dcee510b829b2278e7a9a21d6a284823e7de64a62c7b"
+    },
+    {
+      "path": "public/runtime-translations.mjs",
+      "sha256": "ae5abf17a559b1b4000d422a25a8de9ba76f6d22fa6733045a63b9b41c3eb125"
+    },
+    {
+      "path": "public/handoff-zh.mjs",
+      "sha256": "5c7d7df340bd8bee2638937fb32a8a758a688f4198e1a09938ae3b2202b6b038"
+    },
+    {
+      "path": "public/session-prompt-localized.mjs",
+      "sha256": "e18714abf9a5b838b85b8b6c86fec635065cfaab555c585bda36702228c33b02"
+    },
+    {
+      "path": "docs/vrm-expression-integration.md",
+      "sha256": "1228958ffb58fb838a7294f188613be6542015814594409c0488947a84c95b8d"
+    },
+    {
+      "path": "skills/avatar-expression-authoring/references/integration.md",
+      "sha256": "62a6df17689cc18b540e61bde499ac44b0e560922b62de9249f3a034ad002c1f"
+    },
+    {
+      "path": "scripts/verify-vrm-expressions.mjs",
+      "sha256": "2c1c1b99b1887f49a6c8100fac02e4f4157f49dbfd90a45c65fd8ce01c415c13"
+    },
+    {
+      "path": "public/source-blend.mjs",
+      "sha256": "e166c0d9ee65733445d9c9db70e7c91ae5ececf544eed422383cfb3e1185c62e"
+    },
+    {
+      "path": "scripts/source-blend.mjs",
+      "sha256": "103454b202b796fe3c02313601b9982cb31f5350ffc3e3551c052e28dcfb1d6b"
+    },
+    {
+      "path": "scripts/integrate-expressions.mjs",
+      "sha256": "8e818281c7b73f8e719160981333839eab820523fa776b9bbde81e3ab7d4c5a9"
+    },
+    {
+      "path": "scripts/integrate-expressions.py",
+      "sha256": "53979af762e5411907cc97a18d8a853083036a7cfb99f8a306458f012cd805b9"
+    },
+    {
+      "path": "public/vrm-expression-map.mjs",
+      "sha256": "b78f894ca4694143c5cdc241cadc7e194e146fec4fc55d7cccc361ad4f0e4ff5"
+    },
+    {
+      "path": "server.mjs",
+      "sha256": "f3f145969d2ce3c4be693f9c6549324a83c62a49bd95f4975ff49cebd465ac6c"
+    },
+    {
+      "path": "server-config.mjs",
+      "sha256": "50c8033a5df1b4152a6ca0d3a13ac0c46ae321eefade95ba86b2811ede01e3f3"
+    },
+    {
+      "path": "server-jobs.mjs",
+      "sha256": "f7fcb4070efe1dd0f253ab1e22c23cd948d20a92d5cb8a907c288600326fc432"
+    },
+    {
+      "path": "server-production.mjs",
+      "sha256": "a8d1ae0a8db203a1aef8dd684310d7926afeb072dd71d2cfa14806aefbfb0f62"
+    },
+    {
+      "path": "server-session.mjs",
+      "sha256": "c9c4bae327225847ff30db0d592150826707d93e0cf6a9a22f99527d6f4af162"
+    },
+    {
+      "path": "server-expression-authoring.mjs",
+      "sha256": "cf4aa8ac4dd569b3799093ba0ec4a811dc539b6dafd66fb7c65c704c92487567"
+    },
+    {
+      "path": "scripts/expression-lab.mjs",
+      "sha256": "700687d2ea4422d4032bf997e89e859ff0ba0417357a8811e551f5cdc3012e44"
+    },
+    {
+      "path": "scripts/expression-studio.py",
+      "sha256": "ba245183753294ffd25050959118f982415a415d0cbd0ab24f21b24b2398d828"
+    },
+    {
+      "path": "scripts/expression-mask.py",
+      "sha256": "6f266e1acbb6961ac929e5e702cdb80693f71c3535151e136c942503561f0ed0"
+    },
+    {
+      "path": "scripts/expression-transfer.py",
+      "sha256": "582b64e94f7ad6f00c90177d8513bec0e0a91ded008a0cb6f250cf0ae016b455"
+    },
+    {
+      "path": "assets/expression-authoring/feature-poses.json",
+      "sha256": "974f816529dc8a2cb67632a6b996d9b63e23812626cf9a3fe88d2367ce2f13ff"
+    },
+    {
+      "path": "assets/expression-authoring/pose-guide.png",
+      "sha256": "e118b416375136cfc1d1df1ed3a14943b16628ef3411292ad2a5e9ca705f9be5"
+    },
+    {
+      "path": "skills/avatar-expression-authoring/references/transfer.md",
+      "sha256": "2f144f9aa357862208c57f64067446d942801e048f41ee2c60915f638173f79e"
+    },
+    {
+      "path": "scripts/update-expression-authoring.mjs",
+      "sha256": "9203fecab210ca0e4310793e5c8b04c97085670cee68f64cc721df3ab6ce1243"
+    },
+    {
+      "path": "public/expression-authoring.mjs",
+      "sha256": "5637baeea377a36f9f9ae6f64e4a7bf3a9418ff0059297d8460578b526efa83a"
+    },
+    {
+      "path": "public/expression-editor-data.mjs",
+      "sha256": "bfd96dfc20111297289e6b4dd2b5a249400b6172c66a86f3b0ae6a06da33b563"
+    },
+    {
+      "path": "public/expression-editor-ui.mjs",
+      "sha256": "725ca3b743a850f3053b95b280886ac091b1d2f4bd895782148b01c16b32907a"
+    },
+    {
+      "path": "public/expression-preview.mjs",
+      "sha256": "2326f3c465caacdae26b1f77c501eee82d6df1a71079b1bc19564d017473fdd9"
+    },
+    {
+      "path": "public/expression-editor.css",
+      "sha256": "a42659e986903a54835cdf87fef5ee299f499b7f692c19f5cfaa03ccb7ef1348"
+    },
+    {
+      "path": "public/expression-lab/index.html",
+      "sha256": "103aebc69e48110ec98738a7c664a940d1a14c4888ae0c4556e529df86e943aa"
+    },
+    {
+      "path": "public/expression-lab/lab.mjs",
+      "sha256": "bd96938e95c058c9036329dd65be03df2d35e20a6275ab5e349e31152fd29bb8"
+    },
+    {
+      "path": "public/expression-lab/lab.css",
+      "sha256": "e345737e2a83516e3a5e7d5fbc568c4ded7cbcf6de55c0fc16c82b226ddeac15"
+    },
+    {
+      "path": "skills/avatar-expression-authoring/SKILL.md",
+      "sha256": "79bbaaf048fc10173b3e43c20d807156eb0735832492897811a654748cb967ef"
+    },
+    {
+      "path": "skills/avatar-expression-authoring/agents/openai.yaml",
+      "sha256": "71ee430c7a6022d6a225dc507b94954127a1b16eaaec9fca9089917220f5d275"
+    },
+    {
+      "path": "skills/avatar-expression-authoring/references/anatomy.md",
+      "sha256": "44c0a996ff25792f09d1f4f783f9938159cdd2cdd464780de90b2c23a3dfb3e8"
+    },
+    {
+      "path": "skills/avatar-expression-authoring/references/diagnostics.md",
+      "sha256": "5a73c51b354b7876b8ac8b520c899d4ab41de134c03ed488c3b39004bc93fb9e"
+    },
+    {
+      "path": "skills/avatar-expression-authoring/references/commands.md",
+      "sha256": "0dd1b7caf661b4a868d478d40256f072ab738b131932365dcaf14013b2301283"
+    },
+    {
+      "path": "skills/avatar-expression-authoring/references/visual-quality.md",
+      "sha256": "90029d2711d77c3ce8d6a2746273d674ebb0c9a5eb108137f7fefd9657471afc"
+    },
+    {
+      "path": "assets/expression-authoring/deformation-guide.svg",
+      "sha256": "3c0521ee5d294ae46e510a7ceff97e272bc3d0ccac7bbfde542990aa60716419"
+    },
+    {
+      "path": "assets/expression-authoring/skin-blink-mask.json",
+      "sha256": "bd223ed938641505e98b7e3c0fe4178e935b49c61ea404855d3c70bf2c576088"
+    },
+    {
+      "path": "assets/expression-authoring/make-demo.py",
+      "sha256": "e661e1e3f40d9204d27f4eef072d02f25cc0566ea6c4239b18ee40a9b665de56"
+    },
+    {
+      "path": "docs/expression-authoring.ja.md",
+      "sha256": "58fdb154cca21a18618d2a04e9ea183912c6341dd68cc92e9ea8d92f03b2bfb6"
+    },
+    {
+      "path": "server-review.mjs",
+      "sha256": "a8c9c29ad4c6264de5f075edfb2f649ed4050f85cfd269b6c1dd5a8942c104f8"
+    },
+    {
+      "path": "server-spring-verification.mjs",
+      "sha256": "620718cc92b21cee3db37e85b4cda9a7c81b5282355449518d5679e0d0586274"
+    },
+    {
+      "path": "server-weight-result.mjs",
+      "sha256": "0239ae399b23b98fbfa883622c20064591a42369988af65d35f2e168911fae49"
+    },
+    {
+      "path": "package.json",
+      "sha256": "c9889f15c90a857f97bcb46d0feae3acc56b16407d3b3b139671ec7c16b80421"
+    },
+    {
+      "path": "local-config.example.json",
+      "sha256": "fb860c3a8ea9ac10f24df6839fe9434bdb5cc2627dbbf580218e79237ea44c4e"
+    },
+    {
+      "path": "README.md",
+      "sha256": "c35fd09dd22a8640a2570f275bcef0ad0f83c30c61e99f57ddd8d571e0cd930d"
+    },
+    {
+      "path": "README.ja.md",
+      "sha256": "cca502a7d06cbe69c8fb045181de07aa47c15e91678ee25b20eff00cb97d9dec"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "01dfa83f3bf5678c5c2f3e0f196cba14b61b83c4ba6e48120f848e3e67f10d18"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "b4426bddef070d11175223a824888cf4c2c4bac5984fddf248265deac33d616e"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "3daf22351715e9321f5389b7b40ea4ed2f8da52013b90e5323bf3b61af02ba53"
+    },
+    {
+      "path": "assets/donor/weighted-body.blend",
+      "sha256": "f18be79c8a3ef05eb7d04918025928aa0605a989c813a0872e05b0f55857036c"
+    },
+    {
+      "path": "docs/images/en/01-start.jpg",
+      "sha256": "fe6883a80d70b64b97f783f5e2ba246ed764ccacb073d8c6316e886de2b12267"
+    },
+    {
+      "path": "docs/images/en/02-original.jpg",
+      "sha256": "b5fec50413f0b12ef9acf0c7d0db93c4ca47046491f75bb2103be28f4b1aed4d"
+    },
+    {
+      "path": "docs/images/en/03-request-images.jpg",
+      "sha256": "d25265ce5b584d1defdf31fff5e10a25aed60c3e1a84c4ae33f887859a513fa5"
+    },
+    {
+      "path": "docs/images/en/04-agent-working.jpg",
+      "sha256": "5c6a41e6b1b6fe512264b03e6af76e62fbdb3082eab8499586adf9860808e928"
+    },
+    {
+      "path": "docs/images/en/05-images-front.jpg",
+      "sha256": "e1abe3424fa599664c7eeb7fd6cf6b7960469461382a93d6377fefd82cf358ea"
+    },
+    {
+      "path": "docs/images/en/06-images-left.jpg",
+      "sha256": "1401c0a99e0377bc2c2237490acc6f9b5d278fe23994fbfd2dab80ac9277b7cd"
+    },
+    {
+      "path": "docs/images/en/07-image-detail.jpg",
+      "sha256": "43fe9cf308818aba6ed875c6972b5e5d946414e6b15be3be60cf82053ad3f41b"
+    },
+    {
+      "path": "docs/images/en/09-candidates-head.jpg",
+      "sha256": "05036749a7364a61af6da8999d0631900d1356b2bd17df3f190ca64f3d1fa47d"
+    },
+    {
+      "path": "docs/images/en/11-candidates-decided.jpg",
+      "sha256": "ced91fc5a89e81a34e6df124cd82263abca61921623c7ada68dc4fd15993f704"
+    },
+    {
+      "path": "docs/images/en/13-agent-working-materials.jpg",
+      "sha256": "76c0f8a1a694ae1bb034b425955db8096bedeb8d9f42fe3e15eee0b4487a6d1d"
+    },
+    {
+      "path": "docs/images/en/14-placement-front.jpg",
+      "sha256": "8dad0e874c0eafe8fde4a718b7225f0339f313cbdc977b792bc799d0643c3528"
+    },
+    {
+      "path": "docs/images/en/15-placement-side.jpg",
+      "sha256": "bd6b4ae2b375b971a31dd0afbcf731f57344f0ec1480cfaa58ae3a23788c6da3"
+    },
+    {
+      "path": "docs/images/en/17-review-walk.jpg",
+      "sha256": "2df0537c299c98925298f46c630fa7da27ecfab8e9539e1c61c35da8024bb328"
+    },
+    {
+      "path": "docs/images/en/18-preview.jpg",
+      "sha256": "c1292b45cda9f404da9f26e811aaacabed49e5537b683801f655946ee80c0cab"
+    },
+    {
+      "path": "docs/images/en/19-finish.jpg",
+      "sha256": "78d05a2b1aaaab364a16a572504b6fbc82b0bd982464071bbcf680efa7952eaa"
+    },
+    {
+      "path": "docs/images/en/20-settings.jpg",
+      "sha256": "2cc761dc6878801f318a2eeb05d0dca691823a48f5b090ceb1fb2e0c8f54a100"
+    },
+    {
+      "path": "docs/images/en/21-request-finish.jpg",
+      "sha256": "c2672cc34da2748b7e67cc18555603b7ec11e23045c1cb64e9fb2936bbc6080e"
+    },
+    {
+      "path": "docs/images/en/kit-structure.svg",
+      "sha256": "14df2cea686d19d88203536f4a5c2312c26b3f841e8f9cc9509984c8225ca3d6"
+    },
+    {
+      "path": "docs/images/en/overview-strip.jpg",
+      "sha256": "84fa3c971fb18de6b0ba44dc5baa345628954fe033e6cda4d86e6d9681bf107b"
+    },
+    {
+      "path": "docs/images/en/workflow.svg",
+      "sha256": "cc131d2bac91351e1213a2462ad0384aa28fc45f1f972c5f2b96b0b1bb54c09b"
+    },
+    {
+      "path": "docs/images/ja/01-start.jpg",
+      "sha256": "395eaf35683f48d2a009bfc66686887aa8a73d4b2a82a5a634bb031d38fc29af"
+    },
+    {
+      "path": "docs/images/ja/02-original.jpg",
+      "sha256": "adaa673fac5908987f71ce8d525348f92cd8795ec6f48598cef578fa001de535"
+    },
+    {
+      "path": "docs/images/ja/03-request-images.jpg",
+      "sha256": "46cff88b55f59fac0bad4299398e505a2ad92a9c3c2cc253a15d822ec18f029a"
+    },
+    {
+      "path": "docs/images/ja/04-agent-working.jpg",
+      "sha256": "64e0dbf1f0d0e187cb846b6ad846f7210f8ca6536d8317d564e0c9906466dcf9"
+    },
+    {
+      "path": "docs/images/ja/05-images-front.jpg",
+      "sha256": "7ff1a537980ce92650a06533f51916714037a6caa6466068d655f0cf4950efd4"
+    },
+    {
+      "path": "docs/images/ja/06-images-left.jpg",
+      "sha256": "38acbaef425c6fa98cc29e4f1e51322a8c317ce0618af0c4641d13738a4813da"
+    },
+    {
+      "path": "docs/images/ja/07-image-detail.jpg",
+      "sha256": "ea058b38195b00349acb9f0e96d359f64aee8d23e15a21c0ce11f1a373a74479"
+    },
+    {
+      "path": "docs/images/ja/09-candidates-head.jpg",
+      "sha256": "4e4bd1caa3bb4b7a59c5d8595c58dc582b6793051cd643363ff36501fe7972da"
+    },
+    {
+      "path": "docs/images/ja/11-candidates-decided.jpg",
+      "sha256": "cb3fff54b8268db9e5219d6d1199085ebd73e4e8291736d4176af904c79aa56b"
+    },
+    {
+      "path": "docs/images/ja/13-agent-working-materials.jpg",
+      "sha256": "476bfc055aa046067c4dcd8f3a69bb01563a8a43d90e48f99b6fa5dfa9252d79"
+    },
+    {
+      "path": "docs/images/ja/14-placement-front.jpg",
+      "sha256": "4200e6a5e9ceda8c69f649055830bc9a74a53f6c5ad3f52f7e346c95ee50c928"
+    },
+    {
+      "path": "docs/images/ja/15-placement-side.jpg",
+      "sha256": "5952c46412a30d61eb149cfad3d8450d5f3f1a915e4bc3ce93115332635eb0ba"
+    },
+    {
+      "path": "docs/images/ja/17-review-walk.jpg",
+      "sha256": "365010c519128df174eff053a1efeeeecf69b7496a2f863cea9ea81ed67d675e"
+    },
+    {
+      "path": "docs/images/ja/18-preview.jpg",
+      "sha256": "e9f59498d5c0652e308b54ac77c5d59cd0702ef1c7b787591efb3eb1884df75d"
+    },
+    {
+      "path": "docs/images/ja/19-finish.jpg",
+      "sha256": "9401efde77b27a7411f6d295cf2f2cacb1b5f5bbc041d7a2716b65bdd2ce5e96"
+    },
+    {
+      "path": "docs/images/ja/20-settings.jpg",
+      "sha256": "280a54b8d1c832cb66cd75d990cda403e8fe7ab9643373c9244472a08b490533"
+    },
+    {
+      "path": "docs/images/ja/21-request-finish.jpg",
+      "sha256": "37c05012bf4de34d2421fda2c767dfd7c7e41cc960b23e6b6b3183bacd66a18e"
+    },
+    {
+      "path": "docs/images/ja/kit-structure.svg",
+      "sha256": "f480f8dc34d008c26d494dc9f6f2b80612199619a594a0d56ba83c992ec8a7ad"
+    },
+    {
+      "path": "docs/images/ja/overview-strip.jpg",
+      "sha256": "41658eeb0ac01ceba1692f7ec424be256473a5fe113b280225691c2b0cb46c61"
+    },
+    {
+      "path": "docs/images/ja/workflow.svg",
+      "sha256": "767762a6070af8708e71769764aeb27d147d1a6ac6b54a4b410bb40e6245c1d4"
+    },
+    {
+      "path": "docs/images/readme-hero.png",
+      "sha256": "24ce599d13d4e9520081349935aab3aed0917c564212cc81f76fa23ea0fde765"
+    },
+    {
+      "path": "docs/tutorial.md",
+      "sha256": "78a68cf833034d7fcc4e287476aa63c03f2619848c23c42cc4d611b389201301"
+    },
+    {
+      "path": "docs/tutorial.ja.md",
+      "sha256": "c85ab3b507d31da64ad7b42e3de95aa0c272e39f3f608295863e4a37449c2ecd"
+    },
+    {
+      "path": "docs/browser-use.md",
+      "sha256": "612881509177f24768a0a46c65052cb03caa3d918531fc5f38d837c3a9627b4a"
+    },
+    {
+      "path": "docs/preview-user.ja.md",
+      "sha256": "a00a0393a72d42b4a5f67fae161f19394cf3518871e95947dd06a8e1ebea127a"
+    },
+    {
+      "path": "docs/project-AGENTS.md",
+      "sha256": "4506a0075dca06b89a9530d79b09d47d42a1ccbd231003b90031c089ea7fd90c"
+    },
+    {
+      "path": "docs/license.md",
+      "sha256": "f5cd2d45bee6680f79888d950deba2e65531f11a849d6479257089b3bfa06dd4"
+    },
+    {
+      "path": "docs/license.ja.md",
+      "sha256": "37effd06c89184ab6793a0ccefdf4724d5474292b52842ca184cc3e91c055a58"
+    },
+    {
+      "path": "public/app.mjs",
+      "sha256": "6d67c6a55e601bac2ae64a7406bd00aa656b86e6e627de99d15367350d920e8c"
+    },
+    {
+      "path": "public/archive.mjs",
+      "sha256": "cc617aaf9c85a00bf57118246fc35c715708e167ded3ed7dcc879660810725e9"
+    },
+    {
+      "path": "public/brand/nano-avatar.jpg",
+      "sha256": "f886bde9352a9a3ac743a9c920dc325660459e026852fa3b4affc8f896a03384"
+    },
+    {
+      "path": "public/brand/tripo-dark.png",
+      "sha256": "9fe5a15f3cbe2d4ebd5d375df9458b47c2d35104776aef46aeb660a59a24ac62"
+    },
+    {
+      "path": "public/brand/tripo-light.png",
+      "sha256": "b124a295220f3da65952cfdfc7d15e772d43524ab4db40ba2f60026618961115"
+    },
+    {
+      "path": "public/cameras.mjs",
+      "sha256": "eb20abe1457051f274d481de79fb989dae10e34659a7844de3e27096043248b4"
+    },
+    {
+      "path": "public/candidate-wireframe.mjs",
+      "sha256": "0a8118606058edf80bf9edd5adbdebdc825733a3a348f9c4014aa0de35499bed"
+    },
+    {
+      "path": "public/elyth.css",
+      "sha256": "7daa18ffab16ff26a82663725fd3283feaa991adeece0ccf1e046f74278c2ea1"
+    },
+    {
+      "path": "public/fine-range.mjs",
+      "sha256": "a934249de3facb48e35a3b048b7f96418e911ef8e507e486fabeefcfbfce7826"
+    },
+    {
+      "path": "public/fonts/Orbitron-Bold.ttf",
+      "sha256": "8f0b6b2958d876a4aa0a1be9e6f12847d210bc40fe7ff070db3485d6a4037940"
+    },
+    {
+      "path": "public/fonts/Orbitron-OFL.txt",
+      "sha256": "53300f77e8d7b25fbb971c4980630b1ef1a3a5accc00ff8f54d794d47d0bf670"
+    },
+    {
+      "path": "public/handoff.mjs",
+      "sha256": "35c0286d2eb4cffed7b07a174724d55c5c9147d04ecc85d7c230245036a3d504"
+    },
+    {
+      "path": "public/height-ruler.mjs",
+      "sha256": "a194f38c9fb5a708a08d04e4da707bf5dd28da0d72f3177ce54e03ba7d8f83f6"
+    },
+    {
+      "path": "public/i18n.mjs",
+      "sha256": "ec5cb181c7af4950b52bc05e44bbd9ce0570250eac0ae8dd1e570ffad7f262f1"
+    },
+    {
+      "path": "public/image-info.mjs",
+      "sha256": "68a7738aeeb3d518bf79f064ad2c33f82107213263dcd59114c1aff3b676bfd2"
+    },
+    {
+      "path": "public/image-metadata.mjs",
+      "sha256": "5a91f456875bf9490390e42f04dfa989acf90ab66fd1b027b6fc958dea92929d"
+    },
+    {
+      "path": "public/image-package.mjs",
+      "sha256": "b950880b5f96f333c9ecf8c31c12fb34088d2a19ab4ef1be03cfe43095663277"
+    },
+    {
+      "path": "public/image-ui.mjs",
+      "sha256": "229168a5392e881b6b5d6f8cff75bbf51722c20bf89cda651f8d6aaeea2c04b9"
+    },
+    {
+      "path": "public/images.mjs",
+      "sha256": "dffa3f7fcf73c84c5339997962e9cb3dbed1471871500a5fa46eeea4eb96b856"
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "789874fe08d3e2722cc639ce32efef04d6acc60595632ae026abcc18f1d6ab10"
+    },
+    {
+      "path": "public/journey.css",
+      "sha256": "08598169287e7c1873087c6a0e4c1acc5bbfec10a8d319122ac93c3a2c0634a4"
+    },
+    {
+      "path": "public/journey.mjs",
+      "sha256": "511e05265f60b8e754dfcb0fcbadda0ee28a522e202927f94f9e12c344a5e0dd"
+    },
+    {
+      "path": "public/material-preview.mjs",
+      "sha256": "14540fcea8d3b93de815f803795fbb669fbc857761f281924d023136653d9e2c"
+    },
+    {
+      "path": "public/mtoon-materials.mjs",
+      "sha256": "53cb00d63472b3253cc00ff2d65a863fda1b39b4c0ead41b5fe7f7ffb4e2846f"
+    },
+    {
+      "path": "public/mtoon-profile.json",
+      "sha256": "168d12c8c811994870fd4f1061933ada4810120c2ed58d0b2fcc52d91d3deec0"
+    },
+    {
+      "path": "public/mtoon-vrm.mjs",
+      "sha256": "fa57c822a9c3996c8922f0e1a16c3b0135d6d538a78257a6dd6fa386a15312b0"
+    },
+    {
+      "path": "public/models.mjs",
+      "sha256": "492ba92c0e56f570b273f22f5bd3a090ff48c2835b148978854ef9ed68769a3f"
+    },
+    {
+      "path": "public/mvp-ui.mjs",
+      "sha256": "d94ae98e9f949d1e93f5a45b6641e3a4edff9e175638821ab18a06885d9e357d"
+    },
+    {
+      "path": "public/mvp.css",
+      "sha256": "75f4573608875847d624743dc2f845ecee7087a57226efd2300aa9a935b00617"
+    },
+    {
+      "path": "public/preferences.js",
+      "sha256": "0f84c46b36f0895c77a2120a13e01ecfd408e55971d85d1e8eb82a88c4d14d36"
+    },
+    {
+      "path": "public/preview-avatar.mjs",
+      "sha256": "18e70d49aeb456e77dea8eb52a821adf5e74ee3722d953c4a0f0fe14b2c2ba72"
+    },
+    {
+      "path": "public/spring-physics.mjs",
+      "sha256": "b36783b4b8896f89066aa8b65d811d82067074db00104488343287c6f78e2590"
+    },
+    {
+      "path": "public/preview-gltf.mjs",
+      "sha256": "1647509e47222d9294636ef0c83e62001d659438f1a4859cc4fa8c45ec945404"
+    },
+    {
+      "path": "public/preview-translations.mjs",
+      "sha256": "5c8f481ecb0573e49cfb8ec13de42f6fda3daa700a600bfa407ae7f3885f497b"
+    },
+    {
+      "path": "public/preview-ui.mjs",
+      "sha256": "88a4f38929450fe752d83b96fecf29153cdaba5d634d6690dce0c15201e7174b"
+    },
+    {
+      "path": "public/preview.css",
+      "sha256": "e7c877efbe0bd7a97c43368289e177ec20a5985827e1c2c0cb11a11dd76db1c1"
+    },
+    {
+      "path": "public/production-details.mjs",
+      "sha256": "ee6ff9bd44c9977e39f0c490d79801605a938e8af268a6ad3bf836cb39409cd2"
+    },
+    {
+      "path": "public/production-files.mjs",
+      "sha256": "e789fa4c68c661ab8fb733c0ff3d0ba1bcf5780ef817d32057aad2fd19ac7fda"
+    },
+    {
+      "path": "public/production-job.mjs",
+      "sha256": "18bbd01e82a82d48f5d41fc5c43cb6da1647ee2ff3210f65419d14f16cc5902d"
+    },
+    {
+      "path": "public/production-ui.mjs",
+      "sha256": "06c767844cff375a7679f7f1580e068ff57a6759a4ea91ee58b7f4daf80378d1"
+    },
+    {
+      "path": "public/production.mjs",
+      "sha256": "321f01e64a17a6060951305611d052f1d7c3b31dfc8f74a962c41fdd8b0fde20"
+    },
+    {
+      "path": "public/project.mjs",
+      "sha256": "491f71aa372b4dcb82749871c2887cebe56bff784f8c8f7cf72326d1d2709d0e"
+    },
+    {
+      "path": "public/rig-guide-data.mjs",
+      "sha256": "fa04a78aacd02528297a0a6102db63a563a8765943ab28838aff315e0eb7b18f"
+    },
+    {
+      "path": "public/rig-guide.mjs",
+      "sha256": "faf87f4106d2a5543dd88e769c14493bd0faa19a561456073cc9dda8c19dbe98"
+    },
+    {
+      "path": "public/rig-review.mjs",
+      "sha256": "4637507506d363c69064d329968f79c306f8ad1474128a4b9853866c50669f7a"
+    },
+    {
+      "path": "public/review-vrm.mjs",
+      "sha256": "12e208c4bddaa11df6a0bb76c6b475592042abbcf566eb6d6534241ac6789860"
+    },
+    {
+      "path": "public/vrm-review.mjs",
+      "sha256": "8eb575e821acf78440c86534b3a539f3f1c1554525c4f78a7d149f2bdb0712b5"
+    },
+    {
+      "path": "public/motion-review-ui.mjs",
+      "sha256": "d3d63ffdb4ef3f4a3e3adf635438d284cc0ac8227e3ff0c9e6f1fb3ec1ad7647"
+    },
+    {
+      "path": "public/vrm-export-ui.mjs",
+      "sha256": "0a926f1b15537b8f0d1e6780940f51bc4c2f59ffc06e7b8bb42be4d931c01e2c"
+    },
+    {
+      "path": "public/motion-review.css",
+      "sha256": "a1bc9e4c25e4216c78dd3b72daaa77bd8226e4dac0e35832dbb2edce2618243b"
+    },
+    {
+      "path": "public/roundtrip.mjs",
+      "sha256": "9d908afa433dc3da4c9e0c11b8baa91f9b4a9cb2d75c7029988047fb53faab4f"
+    },
+    {
+      "path": "public/schema.mjs",
+      "sha256": "7a969a3ddd47df25e69ed3608552cc48c0376066fb10d33d138858a513023a06"
+    },
+    {
+      "path": "public/three-view-data.mjs",
+      "sha256": "9878d78842cadb89f8bb8af36739a5f78fd97ab3759a8d38fe0efa1a662c4fdd"
+    },
+    {
+      "path": "public/three-view-import.mjs",
+      "sha256": "b8ce5964ea5c019f0e0f32f3899e33926b02c409c9224a0aa2c973cb5a6df1a1"
+    },
+    {
+      "path": "public/three-view-renderer.mjs",
+      "sha256": "e9507260166722693ba39bdd4c407d4468a5be4f64bccb9f96b7329f35d0eb52"
+    },
+    {
+      "path": "public/three-view-ui.mjs",
+      "sha256": "381f754f899ae7d45a8ef549cbc85de920aeff1dd459ebbd115b3337aa53c078"
+    },
+    {
+      "path": "public/three-view.css",
+      "sha256": "7d10afa8ec5e009270125169369652fb034685a1937f6cf069c6a11c52a9064f"
+    },
+    {
+      "path": "public/session-ui.mjs",
+      "sha256": "a68011fa16b71fe78854be33cfcac138649e6b620615f190c9e92037d4cea466"
+    },
+    {
+      "path": "public/shell.js",
+      "sha256": "7119f958aed82f3b437a526bc67b55cd4a36e9a5aa4aa6c28555315982fb548c"
+    },
+    {
+      "path": "public/style.css",
+      "sha256": "83f2861ac3be83e83a2928f876ec455e20183ba0051268cc9822a31de60144fe"
+    },
+    {
+      "path": "public/translations.mjs",
+      "sha256": "0489be31528bc2a2869e83d54ec65104f0b9ed0fe1d7605d66727c331a98cb74"
+    },
+    {
+      "path": "public/vendor/BufferGeometryUtils.js",
+      "sha256": "5beb9dc7e9248a32f7b5e8cc0dd5fd4054d227d8e19a3a98b4715f6d2784c4ef"
+    },
+    {
+      "path": "public/vendor/FBXLoader.js",
+      "sha256": "0efc8a185f483aafaa81a03ab21e6a5d3caffadeb5eb0acc8299a19d02d14aca"
+    },
+    {
+      "path": "public/vendor/FFLATE-LICENSE.txt",
+      "sha256": "d3268a8f7476666635fe067d0094ee68f9fa1412eb77263520619c980e1e535c"
+    },
+    {
+      "path": "public/vendor/GLTFLoader.js",
+      "sha256": "956746f80fe2af1650a6c0b156ac619f2c66ab9fc697e1d81d3bce1e4654a5d0"
+    },
+    {
+      "path": "public/vendor/NURBSCurve.js",
+      "sha256": "45d23abc745604bffcccf4c6fb9871e844e105d79204035484722db3b7637049"
+    },
+    {
+      "path": "public/vendor/NURBSUtils.js",
+      "sha256": "f1ea8b9ecb8c4d48a19ce3bdba8c289b0a2642e12fce84e77ee2e1fdb345d479"
+    },
+    {
+      "path": "public/vendor/OrbitControls.js",
+      "sha256": "00021f896fee7accad035ada2b72abd9e12f21de349896576e8fd75d9542989e"
+    },
+    {
+      "path": "public/vendor/SkeletonUtils.js",
+      "sha256": "040632db95ec6d2b31e7e50aabb1260af1b85a0901a716062a5ea90972e060fc"
+    },
+    {
+      "path": "public/vendor/THREE-LICENSE.txt",
+      "sha256": "f57eb9202058667d12aebd854fe8a86d6feaeab51078180df5615bfdbd5cff05"
+    },
+    {
+      "path": "public/vendor/fflate.module.js",
+      "sha256": "4bea07664a7dbdd4e4f677a0fd8798ca42ec7cf207553ece5852d7e56c5042e7"
+    },
+    {
+      "path": "public/vendor/three-vrm-LICENSE.txt",
+      "sha256": "b100ea9e0fea5866b52583374c410638b836167265619f30996b610ad82c2960"
+    },
+    {
+      "path": "public/vendor/three-vrm-animation-LICENSE.txt",
+      "sha256": "b100ea9e0fea5866b52583374c410638b836167265619f30996b610ad82c2960"
+    },
+    {
+      "path": "public/vendor/three-vrm-animation.module.js",
+      "sha256": "1075b04bb2a2682ca1f67035b06a7408e2afc62d90b3612768f90e13f2636227"
+    },
+    {
+      "path": "public/vendor/three-vrm.module.js",
+      "sha256": "1a7170a8adbc2cb54a8912d017afc33282f16c62c680ab333c2263e845537234"
+    },
+    {
+      "path": "public/vendor/three.module.js",
+      "sha256": "da7f8aecb0b1e4a55e820cce5dc5a5a8eb13dc379758f215e8fb07937be7a6a3"
+    },
+    {
+      "path": "public/review-walk.mjs",
+      "sha256": "bcf76c2a6de9838779903173515c4786cf85410235c710d50a747aad6f795011"
+    },
+    {
+      "path": "public/review-walk-data.mjs",
+      "sha256": "a884bfb13fab5488a571a16764298051b87e6bade3bc5b7dc35627927c453667"
+    },
+    {
+      "path": "public/elyth_base_walk_v1.vrma",
+      "sha256": "50b27c7363ff844ccb0b71373794326583a601128e90f14de0c3df7bfefe9161"
+    },
+    {
+      "path": "public/weight-job.mjs",
+      "sha256": "08b051690f187c2e0dc469a3bf5d77c2a1abf0b403efc82d00d40e9d223f47b0"
+    },
+    {
+      "path": "public/weight-plan.mjs",
+      "sha256": "ffb3d4f94b5a52b70e96e691ab3ad9569737d1298efa0cc5a87651b773daf66b"
+    },
+    {
+      "path": "public/workflow.mjs",
+      "sha256": "5fc6c70c3e1e19db00d72a06ebf20064f7b29e8820c10c734825faec92c738cd"
+    },
+    {
+      "path": "scripts/agent-session.mjs",
+      "sha256": "327a2a983c36bd0e55edf6ae8e5ebcd2998339f1d7405103330c1ed7cd4844ac"
+    },
+    {
+      "path": "scripts/export-rig.py",
+      "sha256": "ab385e417f5a4ebcf2f1d879cf1e2e17f2fa45dbe24429ba2d9c96defd010b4e"
+    },
+    {
+      "path": "scripts/mtoon-export.py",
+      "sha256": "502eafbfdb83a1fe7c536d0ab26efdaba03f41a27f734f1177266cf889647991"
+    },
+    {
+      "path": "scripts/export-review.py",
+      "sha256": "c6bcf9e3a816000b1848235e90a853f2953426463b799b2969f4168cd6d665a3"
+    },
+    {
+      "path": "scripts/spring-setup.py",
+      "sha256": "7a2781671edbff6031da334e04e4449e9408115994637e7afa0ad90904d08541"
+    },
+    {
+      "path": "scripts/verify-springs.mjs",
+      "sha256": "1558eaa46ce410d2184472dfc6089649b0a905232e966f3291e2a86e30d85d72"
+    },
+    {
+      "path": "scripts/export-segmentation.py",
+      "sha256": "9d0d0c8dc6822f702fd3e346733f595e2aae8652e5b165b0e5491962164c4655"
+    },
+    {
+      "path": "scripts/extract-donor.py",
+      "sha256": "38d97da0e1c47f066cfbba35189fbf3070f0968aa3737ea5cd60978926f89d55"
+    },
+    {
+      "path": "scripts/import-bones.mjs",
+      "sha256": "5ec01cbef54f48863787035b7aaa3b0f355174ca531e48d7ef873586704ad6e7"
+    },
+    {
+      "path": "scripts/package-images.mjs",
+      "sha256": "2c018f4f1dcc770ab1db580a2dfaf9bc82c4e0a7f5944f641ea7136ae9bfccba"
+    },
+    {
+      "path": "scripts/update-three-views.mjs",
+      "sha256": "5b569eafc0a8729b28449b72c5308d627eb8bb127467a5f6bc9606e358c06721"
+    },
+    {
+      "path": "scripts/production.py",
+      "sha256": "a063902bef72ec079e3f52d356f7fe975c9d84385664d8588b8be339c34e7b7b"
+    },
+    {
+      "path": "scripts/project-write.mjs",
+      "sha256": "9554ad1537d8e65e9030b562acaf6c64557fbb1bd4ddc4b6fda204d4e226a4fd"
+    },
+    {
+      "path": "scripts/run-local-job.mjs",
+      "sha256": "ee3fa4b9f6bbcb095cdbef9fbdb55787c0c8a75208bc54dbecb0d9906fff89a1"
+    },
+    {
+      "path": "scripts/separate-springs.py",
+      "sha256": "6b3f0fc8fec977cb7900889cb135501a9a9e22de45cdbf88cdedf0bffed5724d"
+    },
+    {
+      "path": "scripts/set-weight-plan.mjs",
+      "sha256": "1b6a9b562e2af8400237c063668eb68fe4edd95eca1cbc8ad3e6f906200750b6"
+    },
+    {
+      "path": "scripts/transfer-weights.py",
+      "sha256": "377a139cc0c8fd7cc460d53f4873269f1cbe2675c9afaffc72963ce599f3649a"
+    },
+    {
+      "path": "scripts/normalize-donor.py",
+      "sha256": "5a3352a38332ea9f241d58b1fec81815eb1378173074bbe8dfb458c98a040dfa"
+    },
+    {
+      "path": "scripts/plan-skirt-colliders.py",
+      "sha256": "c8eb1be2928fe3863326d9bd43ae2509bbcc54b338d77580c7d5c6af741c4527"
+    },
+    {
+      "path": "scripts/apply-skirt-colliders.py",
+      "sha256": "75c0af886a2689ff6682c447a35a6a7393d5b7ce3c7a2d4070410dd24c9290f6"
+    },
+    {
+      "path": "scripts/verify-collisions.mjs",
+      "sha256": "dc5004de3d89da8bc6b3371a5cfaa1dace7e452b9bcea0561bf9a882574bc0de"
+    },
+    {
+      "path": "public/collision-physics.mjs",
+      "sha256": "54bd849ffd47dcd1f487c98f0774b25eee4dd43ab28432fc4d6dd3024e649cc9"
+    },
+    {
+      "path": "skills/avatar-weight-transfer/scripts/body_finish.py",
+      "sha256": "88b13a0406f8fdb5ca8cfb2852e8c3729b6335272189929b36d6d79d1665684e"
+    },
+    {
+      "path": "skills/avatar-weight-transfer/scripts/replace_body.py",
+      "sha256": "e4a9d3c692f252eac5e9d8769ac1f29b5fa605930d74ab35c6bfff22a97395eb"
+    },
+    {
+      "path": "skills/avatar-weight-transfer/references/body-workflow.md",
+      "sha256": "9a5745e5609c1d4ac20084d56cd5a272f0de1d1421cd7911030b61738df40b40"
+    },
+    {
+      "path": "skills/avatar-spring-setup/references/skirt-placement.md",
+      "sha256": "f122491591a36becfe5d832ffa6d6d153c072200e8ca8f4afb489b0a43ee5bd6"
+    },
+    {
+      "path": "skills/avatar-spring-setup/references/collider-application.md",
+      "sha256": "6730c12abfeba5f3ca46500c909dee6df6a93185add038ea8db473b4bfebbc61"
+    },
+    {
+      "path": "skills/avatar-spring-setup/references/collision-validation.md",
+      "sha256": "b4c6bdbc2ae025289a41a8d122bd3fe822892eb37f0869b0d11a5e89b49bd92a"
+    },
+    {
+      "path": "scripts/tripo-project.mjs",
+      "sha256": "c730b948e4168efbd57ba9ad182a07748082e5dbdddbccc6a65e8af62fd15b6a"
+    },
+    {
+      "path": "scripts/update-images.mjs",
+      "sha256": "01bc8723cb9280cedaa8ab045696a70878b090597fe400952a9de637ccd65356"
+    },
+    {
+      "path": "scripts/update-model.mjs",
+      "sha256": "a08f738f261b6bb80e5f653463b00248b90630e70356e2046999a3a54afafa79"
+    },
+    {
+      "path": "scripts/update-spring-parts.mjs",
+      "sha256": "94b96f30146b216235ecc7f75167f6e1c7269a3721940666f3626c5fd40cd575"
+    },
+    {
+      "path": "skills/avatar-spring-setup/SKILL.md",
+      "sha256": "01e664ca89e468400122c71a5fa5980c22cf57567dab1521a189f307f083b52f"
+    },
+    {
+      "path": "skills/avatar-weight-transfer/SKILL.md",
+      "sha256": "de46603f89fb29600e0fabbedbf213607ca6b0a5c3b18ff1971df3b8a1b9a984"
+    },
+    {
+      "path": "skills/avatar-weight-transfer/references/bone-guide.md",
+      "sha256": "046620da40fa0f8908d186aed08d6773ad9f6d85ee4b0c2a704394a7ceeb1107"
+    },
+    {
+      "path": "skills/avatar-weight-transfer/references/manual-transfer.md",
+      "sha256": "6869111bc80ac173e1dd39fa56d1fdcfcf07f15375d273a3f98e478e84d42eb9"
+    },
+    {
+      "path": "skills/avatar-weight-transfer/references/spring-review.md",
+      "sha256": "a6f9fe7cbe4b910de3b90e05b9d07041fc07daea1fc5d3980e1f0841517ed2b9"
+    },
+    {
+      "path": "skills/avatar-weight-transfer/scripts/from_guide.py",
+      "sha256": "31e72a942689dc3205b5abb8b7c18675ed29af4f330976d5932415ba39bcff79"
+    },
+    {
+      "path": "skills/avatar-weight-transfer/scripts/transfer.py",
+      "sha256": "6ec0d29e38633adc77e252bd1825942a9f7e254421ab7febd1bbe454b5cd8b8b"
+    },
+    {
+      "path": "skills/character-material-brushup/SKILL.md",
+      "sha256": "91efc65191dbeef1fc7b2a706808bb8d7445cc5cd3311cc900e358db2128b8ae"
+    },
+    {
+      "path": "skills/character-material-brushup/agents/openai.yaml",
+      "sha256": "99d08a2ddeb4fa4c935932cff4fdf0f1d3a854fe0a582cb923eba48656a4cc5c"
+    },
+    {
+      "path": "skills/character-material-brushup/references/painting.md",
+      "sha256": "ed2aaa3a6ecddcc0a50515f6afe652b58abd18360bce1ef74582650411e198bc"
+    },
+    {
+      "path": "skills/character-material-brushup/references/prompts.md",
+      "sha256": "858a734698e153f29ab6e7f377fc9ccaf932d0670c27fb4fa8b3a4ab5f5ac056"
+    },
+    {
+      "path": "skills/character-material-brushup/references/reference-research.md",
+      "sha256": "d276d1b30bbfe4008130ee3059acb0d1ce7d2a619593b3b6deef5cbc3969fe87"
+    },
+    {
+      "path": "skills/character-three-views/SKILL.md",
+      "sha256": "a8d701c610db2434c1adf52bf01b99c741371584e6adc9f6b12b0dac57a711a2"
+    },
+    {
+      "path": "skills/character-three-views/agents/openai.yaml",
+      "sha256": "5dcd252a98a4c741f140ed010213bdf0d2480357d98fa2f531791b464e10d3a0"
+    },
+    {
+      "path": "skills/character-three-views/references/prompts.md",
+      "sha256": "55282557a4eb170b8890367df577f5cae6e1ce6793ac2ca13090d345e72230d0"
+    },
+    {
+      "path": "skills/character-three-views/references/delivery.md",
+      "sha256": "3041d8940530e21e800e40c194765b676eeaa2992c6e828025e4370576668846"
+    },
+    {
+      "path": "skills/character-parts-images/SKILL.md",
+      "sha256": "6b70ccbbf43bd2771792ed73e861ce4f775f9232327ae783d91c3d44ed45a34c"
+    },
+    {
+      "path": "skills/character-parts-images/agents/openai.yaml",
+      "sha256": "cd5a51bfc762f1654b6d6ead96dee1cc369ea92fd877abcdff751b361817a1dc"
+    },
+    {
+      "path": "skills/character-parts-images/references/part-contract.md",
+      "sha256": "60da645d7cb91e09942727616caf795dff0de20b27698de879b202d1a2b0c75a"
+    },
+    {
+      "path": "skills/character-parts-images/references/prompts.md",
+      "sha256": "617d77871e253b82ad9addc1bb059ca4f7115205857f67edd667d895b994eee6"
+    },
+    {
+      "path": "skills/character-parts-images/scripts/check_assets.py",
+      "sha256": "4559304a64cdb4dcbe4ce7f6510e2e9cf86bf821efb8c564039bd533c0e96b2e"
+    },
+    {
+      "path": "skills/charakit-project/SKILL.md",
+      "sha256": "14905a23dc8c058d5265ed9035b554681a3ca150a77fb20280a2712ca97ad1c7"
+    },
+    {
+      "path": "skills/charakit-project/references/common.md",
+      "sha256": "01248624b2bc8ddabfc92023359bd07a66f69ed5c719c67a72459440fe06cd00"
+    },
+    {
+      "path": "skills/charakit-project/references/image-delivery.md",
+      "sha256": "2522efa71987bc56305f606c0d3bdbbbc85a901378b4bf403a788ab823fb3a1e"
+    },
+    {
+      "path": "skills/charakit-project/references/production-format.md",
+      "sha256": "df3058adcde086431d044fd1f7f057b5b7f3046dcad528cbd0e56f4456364ad7"
+    },
+    {
+      "path": "skills/charakit-project/references/project-format.md",
+      "sha256": "3f4f319ad82d583307096e5da3b1f9f4a195659bcc4b5e265ee79213e64cece2"
+    },
+    {
+      "path": "skills/charakit-project/scripts/import_guides.py",
+      "sha256": "0b1b24df590752ebe496583780351b6c84896d2483fdc318ae3979b09513d416"
+    },
+    {
+      "path": "skills/charakit-project/scripts/import_models.py",
+      "sha256": "c76043015411850cb58b01683bd9f7b70755994346ff10c41a38b674c7bd8258"
+    },
+    {
+      "path": "skills/charakit-project/scripts/production_data.py",
+      "sha256": "871533fb79d1fcbee8940d5bf2758e1f4615d24d86035155e965555605a0d4d8"
+    },
+    {
+      "path": "skills/charakit-project/scripts/unpack.py",
+      "sha256": "5ec3e8a2b78f6fb73c8643a95d3bcaadce558286bb3fa32754bed18791899538"
+    },
+    {
+      "path": "skills/tripo-agent-workflow/SKILL.md",
+      "sha256": "c03c4826001803b709dde579a1c1a98d19801057a6e02cb36e765ce1178f5471"
+    },
+    {
+      "path": "skills/tripo-agent-workflow/agents/openai.yaml",
+      "sha256": "e71836575f0d4ed4439dcdd9a1f860000ba990004172e446452ed438558a52b6"
+    },
+    {
+      "path": "skills/tripo-agent-workflow/references/commands.md",
+      "sha256": "8a028976a51556f2fe343214eb38acef3701b6d5e2243339ee7f0e92e34097ab"
+    },
+    {
+      "path": "skills/tripo-agent-workflow/references/retexture-images.md",
+      "sha256": "8b6df571fba4f2a61b3dfc907328eda876b278a9b0bb41c08f6e422298605402"
+    },
+    {
+      "path": "skills/tripo-agent-workflow/references/tripo-ui.md",
+      "sha256": "92a0e6004af8fd71fee7fd6c274eb8090977876f67c114c0af490fd29b1f195d"
+    },
+    {
+      "path": "skills/tripo-character-setup/SKILL.md",
+      "sha256": "8f24c7491a48b0ff72cb33e681eb3a2cb97d78e7ccac3f93606ed9bcd6b0ccdb"
+    },
+    {
+      "path": "skills/tripo-character-setup/references/humanoid-setup-guide.md",
+      "sha256": "393eacd0c2f69920d152213eb4ae8ad1a60f0f2eeb698b84fcf443827fc09c0b"
+    },
+    {
+      "path": "skills/tripo-character-setup/scripts/humanoid_setup.py",
+      "sha256": "ff7d4ec14ee52b484118d23c2cd7948f8128d0b9f716cf92994c8108a63cc543"
+    },
+    {
+      "path": "skills/tripo-studio-download/SKILL.md",
+      "sha256": "4bbed99344fa6beaa63f33bc17b92cc05cdaf6af42c7abe28620519deb8a138a"
+    },
+    {
+      "path": "skills/tripo-studio-download/agents/openai.yaml",
+      "sha256": "f4cebb1cf13452c3900d8e338b12b9693933d288f1945bf97c57c3bcb4788d1b"
+    },
+    {
+      "path": "skills/tripo-studio-download/scripts/receive.mjs",
+      "sha256": "33fe7a6533ed9fc7b625a510251811d57953fb2f3ef99b33b4fc26f1e2ac096c"
+    },
+    {
+      "path": "README.ko.md",
+      "sha256": "9d15d5858f42ef1df7a31bc3ab95edf7b1e03b8508dd85c1af305c362e8930e2"
+    },
+    {
+      "path": "docs/tutorial.ko.md",
+      "sha256": "dedb55447cd76e4f419c6a54d05a35e44a4133042df3c057bb115819333dae26"
+    },
+    {
+      "path": "docs/preview-user.ko.md",
+      "sha256": "b18f94f412f10e66362c9551ae1ec3935dc5612f6a46afabd05fe070b05cf1b1"
+    },
+    {
+      "path": "docs/license.ko.md",
+      "sha256": "963d8a7aacfae84d94d91598f24ad9d1b10296da2ec72ed139d84907e8b701de"
+    },
+    {
+      "path": "docs/browser-use.ko.md",
+      "sha256": "c3548c77221c86a25779a48d1cd38b8f03fcedaae1c79022848221761a660b4b"
+    },
+    {
+      "path": "public/locales.mjs",
+      "sha256": "1cb50ba1f03e1e23a7b31c230a9ca2babb676917c5e95949c87aa77e15a7d177"
+    },
+    {
+      "path": "public/ui-translations.mjs",
+      "sha256": "9d412b1323c3933cd7bc24d61ca514bffbf3984adf62b010776f12d22a406c2e"
+    },
+    {
+      "path": "public/translations-ko.mjs",
+      "sha256": "b372bc0c60280f5e7a4d06e2015b3359859f5e7bd54a99ea7c23d9b54090bdab"
+    },
+    {
+      "path": "public/session-prompts.mjs",
+      "sha256": "2a119d8d07bab81ff16baaef0a06b6c7bdc419d82f2c8df279b6f90122bd53b6"
+    },
+    {
+      "path": "public/task-translations-ko.mjs",
+      "sha256": "72df180c1907883904e94f74f1a7f690ae9617c8e93f435deb6fadf6267cfb8c"
+    },
+    {
+      "path": "public/handoff-ko.mjs",
+      "sha256": "c86358b4fead1d19ddfa0ae0bed125afac36f0f84fe974fe0637dd10da46ad05"
+    },
+    {
+      "path": "docs/images/ko/01-start.jpg",
+      "sha256": "717be918b0e0a259b5b4e3799157bc5294f33f52e0c71fe851ec32acb517af10"
+    },
+    {
+      "path": "docs/images/ko/02-original.jpg",
+      "sha256": "66c1cda469c8edaadd4610ea4eb56b03bcaeee6e6a16b50b6f1319ca18098f5c"
+    },
+    {
+      "path": "docs/images/ko/03-request-images.jpg",
+      "sha256": "59dc954bd5ea4661ff2b78da9e9f07225b28d84a914acb67b59055c34ece1e50"
+    },
+    {
+      "path": "docs/images/ko/04-agent-working.jpg",
+      "sha256": "b0653b9817b0ed2a33a936e838bfed06bdb5d0b622177351693e2318797f4457"
+    },
+    {
+      "path": "docs/images/ko/05-images-front.jpg",
+      "sha256": "93b89cd835ed6b9c9960553ef4de5f5dc57cd8251bfb12396c51123bd78e739f"
+    },
+    {
+      "path": "docs/images/ko/06-images-left.jpg",
+      "sha256": "7549e73f32e132adb3fffbaaf5da55833ed7f00726f49d6dab10fb60d564bfeb"
+    },
+    {
+      "path": "docs/images/ko/07-image-detail.jpg",
+      "sha256": "c6ffb51403686cdae339481ad03317a045ddb963e60a2418fce997fbc8a2ea6d"
+    },
+    {
+      "path": "docs/images/ko/09-candidates-head.jpg",
+      "sha256": "06d73913ab06c134315b6a21393d679ef401ec520af24d6b246e115aa2bb1b46"
+    },
+    {
+      "path": "docs/images/ko/11-candidates-decided.jpg",
+      "sha256": "72a4c9e68653818b93b025191318478f519620ae80ecee22a3be30c4e882332e"
+    },
+    {
+      "path": "docs/images/ko/13-agent-working-materials.jpg",
+      "sha256": "3519caa9c0394d22ace4b4c0a6a1f743fd75069cb99cbd61f3d0f840beac73bc"
+    },
+    {
+      "path": "docs/images/ko/14-placement-front.jpg",
+      "sha256": "56a13b69a0e00f49c90b6ab18dab4cdaf1b2eba9e7fa76ad52a028e0ec35d909"
+    },
+    {
+      "path": "docs/images/ko/15-placement-side.jpg",
+      "sha256": "19b1bea289d451d30052a80b771eb658f095e5b413456b7e05b08def7d76e725"
+    },
+    {
+      "path": "docs/images/ko/17-review-walk.jpg",
+      "sha256": "d7d79b06722f2cb7d8b568004cf9a5cb6ba8e7d50c7006050f80c43b79c786cf"
+    },
+    {
+      "path": "docs/images/ko/20-settings.jpg",
+      "sha256": "c70a7559a134f8af8f52e58995e6b80bf3d8f587570a7c938a59fb978216f0ef"
+    },
+    {
+      "path": "docs/images/ko/overview-strip.jpg",
+      "sha256": "999b3811689feeb9540aab25c44bbf6376de2a84c1f5b66644581932eca54668"
+    },
+    {
+      "path": "docs/images/ko/workflow.svg",
+      "sha256": "115c898d5383921c122238f53b109c3c8431ec54359df74108460a84e748382d"
+    },
+    {
+      "path": "docs/images/ko/kit-structure.svg",
+      "sha256": "d6d35e696c418c06b9a8d2d4e6ebfc569fe09fe802867c12ed2c3e3f3e2354d9"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "02cb20dbb48ed685a96a6f43fe6e4a801ebdf0412c7d3887cee25398c9600c15"
+    }
+  ]
+}
